@@ -47,7 +47,7 @@ Ensure you have the following installed:
    |python -m venv halicareenv |
    |source halicareenv/bin/activate|
 
-   ## Windows
+   ### Windows
    | cmd |
    |----------|
    |python -m venv halicareenv |
