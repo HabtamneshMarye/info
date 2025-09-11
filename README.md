@@ -6,7 +6,7 @@ Halicare is a healthcare platform that addresses the challenges faced by HIV/AID
 ## Features
 
 * **User Management:** Secure registration and authentication for patients and clinicians.
- **Clinic and Service Directory:** Comprehensive database of operational clinics, their services (e.g., HIV testing, ARV refills, counseling), and geolocation data.
+* **Clinic and Service Directory:** Comprehensive database of operational clinics, their services (e.g., HIV testing, ARV refills, counseling), and geolocation data.
 * **Appointment Booking:** Patients can book appointments with clinics, including transfer letter uploads for new patients.
 * **ARV Availability Tracking:** Real-time updates on ARV stock availability at clinics.
 * **Scalable Architecture:** Modular Django-based backend for easy integration and maintenance.
@@ -38,7 +38,7 @@ Ensure you have the following installed:
    | bash |
    |----------|
    |git clone https://github.com/akirachix/halicare-backend.git
-    cd halicare-backend|
+    cd halicare-backend
 
 ### 2.Create and Activate a Virtual Environment: Linux/macOS:
    
