@@ -38,8 +38,7 @@ Ensure you have the following installed:
    | bash |
    |----------|
    git clone https://github.com/akirachix/halicare-backend.git
-   |----------|
-    cd halicare-backend
+   cd halicare-backend
 
 ### 2.Create and Activate a Virtual Environment: Linux/macOS:
    
