@@ -35,7 +35,7 @@ Ensure you have the following installed:
 
 ### 1.Clone the Repository:
    
-    bash 
+   | bash |
    |----------|
    git clone https://github.com/akirachix/halicare-backend.git
     cd halicare-backend
