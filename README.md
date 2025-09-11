@@ -14,19 +14,20 @@ Halicare is a healthcare platform that addresses the challenges faced by HIV/AID
 
 ## Technology Stack
 
-* **Python 3.13+:** Modern Python for reliable development.
-* **Django 4.2+:** A high-level web framework for rapid development.
-* **Django REST Framework:** For building secure and scalable APIs.
-* **PostgreSQL:** A robust relational database for managing healthcare data.
-* **drf-yasg:** Generates interactive Swagger documentation.
+* **Backend:** Python, Django, Django REST Framework
+* **Database:** PostgreSQL
+* **API Documentation:** drf-yasg (Swagger/ReDoc)
+* **Web Server:** Gunicorn
+* **Static Files:** Whitenoise
 * **Token Authentication:** Secure access to APIs and user sessions.
 
 ## Getting Started
+Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
 
 ### Prerequisites
 
 Ensure you have the following installed:
-* Python 3.13 or higher
+* Python 3.13 
 * pip package manager
 * Virtual environment tool (e.g., venv)
 * PostgreSQL database
